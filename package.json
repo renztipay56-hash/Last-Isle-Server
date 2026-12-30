@@ -1,13 +1,10 @@
 {
-  "name": "last-isle-server",
+  "name": "last-isle-3d-online",
   "version": "1.0.0",
-  "description": "Last Isle 3D Multiplayer Server",
+  "private": true,
+  "description": "Last Isle 3D browser game and WebSocket multiplayer relay",
   "main": "server.js",
-  "scripts": {
-    "start": "node server.js"
-  },
-  "dependencies": {
-    "express": "^4.21.2",
-    "ws": "^8.18.0"
-  }
+  "scripts": {"start": "node server.js"},
+  "engines": {"node": ">=18"},
+  "dependencies": {"ws": "^8.18.0"}
 }
