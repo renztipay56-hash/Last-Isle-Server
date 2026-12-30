@@ -805,7 +805,7 @@ function animateDraw(dt){
 
 function newGun(type){return{type,ammo:GUNS[type].mag}}
 /* ONLINE BR: basic live player-position sync */
-const ONLINE_SOCKET_URL='https://last-isle-server-2.onrender.com';
+const ONLINE_SOCKET_URL='wss://last-isle-server-2.onrender.com';
 let onlineSocket=null,onlineId=null,onlineSendAt=0,onlineRemotes=new Map(),onlineEnabled=false;
 function clearOnlineRemotes(){for(const f of onlineRemotes.values())world.remove(f.root);onlineRemotes.clear()}
 function connectOnline(){
